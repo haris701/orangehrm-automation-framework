@@ -5,4 +5,4 @@ def test_valid_login(driver):
     login_page.login("tomsmith", "SuperSecretPassword!")
 
     message = login_page.get_success_message()
-    assert "You logged into a secure area" in message
+    assert "You logged into a secure area!" in message
