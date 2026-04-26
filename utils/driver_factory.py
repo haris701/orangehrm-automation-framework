@@ -4,11 +4,17 @@ from selenium.webdriver.chrome.options import Options
 from webdriver_manager.chrome import ChromeDriverManager
 
 def get_driver(browser):
-    if browser == "chrome":
+    if browser.lower() == "chrome":
         options = Options()
         options.add_argument("--start-maximized")
+
+        # ✅ FORCE correct Chrome (Program Files version 147)
+        options.binary_location = r"C:\Program Files\Google\Chrome\Application\chrome.exe"
+
+        service = Service(ChromeDriverManager().install())
+
         driver = webdriver.Chrome(
-            service=Service(ChromeDriverManager().install()),
+            service=service,
             options=options
         )
     else:
