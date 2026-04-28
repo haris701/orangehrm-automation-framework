@@ -69,15 +69,6 @@ pytest --html=reports/report.html
 
 ---
 
-🔮 Future Enhancements
-
-* Add Dashboard, PIM, Leave modules
-* Integrate logging
-* Add CI/CD pipeline (GitHub Actions)
-* Cross-browser testing support
-
----
-
 👨‍💻 Author
 
 **Haris Muzaffar**
