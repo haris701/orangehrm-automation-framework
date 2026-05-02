@@ -1,6 +1,6 @@
-# 🧪 OrangeHRM End-to-End Test Automation Framework
+OrangeHRM Test Automation Framework
 
-## 📌 Overview
+Overview
 
 This project is a **UI test automation framework** built for the OrangeHRM application using **Python, Selenium WebDriver, and Pytest**.
 
@@ -8,7 +8,7 @@ It follows the **Page Object Model (POM)** design pattern to ensure scalability,
 
 ---
 
-## 🚀 Tech Stack
+Tech Stack
 
 * Python
 * Selenium WebDriver
@@ -17,7 +17,7 @@ It follows the **Page Object Model (POM)** design pattern to ensure scalability,
 
 ---
 
-## 📂 Project Structure
+📂 Project Structure
 
 ```
 AUTOMATION-FRAMEWORK/
@@ -35,27 +35,16 @@ AUTOMATION-FRAMEWORK/
 └── README.md
 ```
 
----
 
-## ✅ Test Scenarios Covered
+🧪 How to Run Tests
 
-### 🔐 Login Module
-
-* TC_01: Valid Login
-* TC_02: Invalid Login
-* TC_03: Empty Fields (planned)
-
----
-
-## 🧪 How to Run Tests
-
-### 1️⃣ Install dependencies
+1️⃣ Install dependencies
 
 ```
 pip install -r requirements.txt
 ```
 
-### 2️⃣ Run tests
+2️⃣ Run tests
 
 ```
 pytest --html=reports/report.html
@@ -63,14 +52,14 @@ pytest --html=reports/report.html
 
 ---
 
-## 📊 Reports
+📊 Reports
 
 * HTML reports are generated inside the `reports/` folder
 * Screenshots are captured on failure
 
 ---
 
-## 🎯 Key Features
+🎯 Key Features
 
 * Page Object Model (POM) design
 * Explicit waits for stability
@@ -80,18 +69,6 @@ pytest --html=reports/report.html
 
 ---
 
-## 🔮 Future Enhancements
-
-* Add Dashboard, PIM, Leave modules
-* Integrate logging
-* Add CI/CD pipeline (GitHub Actions)
-* Cross-browser testing support
-
----
-
-## 👨‍💻 Author
-
-**Ibad Ur Rehman**
-
+👨‍💻 Author
 
 **Haris Muzaffar**
